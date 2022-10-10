@@ -1,4 +1,4 @@
-## Generating our new app
+### Generating our new app
 
 ---
 
