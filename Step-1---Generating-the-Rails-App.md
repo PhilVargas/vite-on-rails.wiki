@@ -7,7 +7,7 @@ to do some preparation prior to installing vite.
 To setup your own project we need to, generate your rails project:
 
 ```
-rails new my-app -M -C -T --skip-hot-wire -d postgresql
+rails new my-app -M -C -T -d postgresql --skip-hot-wire
 ```
 
 This creates lots of things in our gemfile which we don't need,
@@ -57,3 +57,6 @@ end
 ```bash
 bundle install; rails generate rspec:install;
 ```
+
+Now we create our database
+`bin/rails db:create; bin/rails db:migrate; bin/rails db:test:prepare`
