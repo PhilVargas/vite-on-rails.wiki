@@ -10,6 +10,7 @@ To setup your own project we need to, generate your rails project:
 rails new my-app -M -C -T -d postgresql --skip-hot-wire
 ```
 
+
 This creates lots of things in our gemfile which we don't need,
 because we're going to be using vite to build our frontend application.
 We can delete these three mentions from our gemfile:
@@ -41,6 +42,7 @@ becomes
 //= link_tree ../../../vendor/frontend .js
 ```
 
+### Prepare Rspec
 Next we add rspec to `:development`, `:test`
 
 ```ruby
@@ -58,5 +60,5 @@ end
 bundle install; rails generate rspec:install;
 ```
 
-Now we create our database
+### Create our database
 `bin/rails db:create; bin/rails db:migrate; bin/rails db:test:prepare`
