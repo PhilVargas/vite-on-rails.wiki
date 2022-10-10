@@ -52,4 +52,8 @@ import "controllers"
 
 Next lets delete the `frontend/controllers` folder since we're not using hotwire/stimulus
 
+## Configuring Jest
+
+TODO
+
 Next up: We'll add our tsconfig, Vite, and the vite_rails gem
