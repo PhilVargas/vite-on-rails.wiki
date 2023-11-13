@@ -5,9 +5,9 @@ Create a `package.json` on the top level that looks like:
 
 ```json
 {
-  scripts: {
-    test: jest,
-    watch: jest --watch
+  "scripts": {
+    "test": "jest",
+    "watch": "jest --watch"
   }
 }
 ```
