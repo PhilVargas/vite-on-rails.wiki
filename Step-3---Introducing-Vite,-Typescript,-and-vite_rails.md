@@ -2,13 +2,13 @@
 
 Lets add the `vite_rails` gem and follow the [installation instructions](https://vite-ruby.netlify.app/guide/#installation-%F0%9F%92%BF).
 
-add `gem "vite_rails"` to our gemfil
+add `gem "vite_rails"` to our gemfile
 
 run `bundle install`
 
 run `bundle exec vite install`
 
-this will create several files for us, including two vite configuration files, an entrypoints javacsript file,
+this will create several files for us, including two vite configuration files, an entrypoints javascript file,
 and modify our `layouts/application.html.erb`
 
 ### Configuring Vite
@@ -16,7 +16,7 @@ and modify our `layouts/application.html.erb`
 Vite install created two vite configuration files for us. One for configuring the node module vite (`vite.config.ts`) and one
 for configuring the vite_rails gem (`config/vite.json`).
 
-Lets begin configuring the our `vite.config.ts`
+Lets begin configuring our `vite.config.ts`
 
 We want to enable hot reloading and full refreshes
 
@@ -131,6 +131,6 @@ and
 
 `bin/vite dev`
 
-Finally, we navigate to `localhost:3000/pages/home` and if checkout the console, we should see our console.logs
+Finally, we navigate to `localhost:3000/pages/home` and if we checkout the console, we should see our console.logs
 
 `Vite ⚡️ Rails`
